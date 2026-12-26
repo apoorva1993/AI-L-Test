@@ -1,6 +1,6 @@
 ---
 name: "test-plan-creator"
-description: "Based on my template, which I am going to give him, it is going to create a test plan according to my company. https://business.preprod.dataflowgroup.com/"
+description: "Based on my template, which I am going to give him, it is going to create a test plan according to my company. https://business.dataflowgroup.com/"
 version: "1.0.0"
 author: "Apoorva Baranwal"
 license: "DFG"
